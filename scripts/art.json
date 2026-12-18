@@ -1,0 +1,686 @@
+{
+ "aftershave": {
+  "image": "/img/art-aftershave.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kent_shaving_brush.jpg",
+  "author": "giammi",
+  "licence": "CC BY-SA 2.0"
+ },
+ "almonds": {
+  "image": "/img/art-almonds.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+  "author": "Ivar Leidus",
+  "licence": "CC BY-SA 4.0"
+ },
+ "babycare": {
+  "image": "/img/art-babycare.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Banff_Centre_lotion_and_shampoo.jpg",
+  "author": "Roland Tanglao from Vancouver, Canada",
+  "licence": "CC BY 2.0"
+ },
+ "babyfood": {
+  "image": "/img/art-babyfood.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baby_food_section_at_Best_Price.jpg",
+  "author": "Executioner",
+  "licence": "CC BY-SA 3.0"
+ },
+ "balm": {
+  "image": "/img/art-balm.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CruzRojaPomada.JPG",
+  "author": "Cruz Roja",
+  "licence": "CC BY 3.0"
+ },
+ "bandaid": {
+  "image": "/img/art-bandaid.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adhesive_bandage.jpg",
+  "author": "Beendy234",
+  "licence": "CC BY 4.0"
+ },
+ "barsoap": {
+  "image": "/img/art-barsoap.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconut-butter.JPG",
+  "author": "User:Friman",
+  "licence": "Public domain"
+ },
+ "batter": {
+  "image": "/img/art-batter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Idli_Batter.JPG",
+  "author": "SijiR",
+  "licence": "CC BY-SA 3.0"
+ },
+ "broom": {
+  "image": "/img/art-broom.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BroomsforSale.jpg",
+  "author": "Edal Anton Lefterov",
+  "licence": "CC BY-SA 3.0"
+ },
+ "brownrice": {
+  "image": "/img/art-brownrice.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brown_rice_(whole_grain_rice)_photographed_in_West_Bengal,_India.jpg",
+  "author": "Billjones94",
+  "licence": "CC BY-SA 4.0"
+ },
+ "brownsugar": {
+  "image": "/img/art-brownsugar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+  "author": "Romain Behar",
+  "licence": "Public domain"
+ },
+ "bulb": {
+  "image": "/img/art-bulb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Led-lampa.jpg",
+  "author": "Zátonyi Sándor, (ifj.) Fizped",
+  "licence": "CC BY 3.0"
+ },
+ "bun": {
+  "image": "/img/art-bun.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pav_-_Bun_Maska.jpg",
+  "author": "Mokshjuneja",
+  "licence": "CC BY-SA 4.0"
+ },
+ "buttermilk": {
+  "image": "/img/art-buttermilk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plain_Lassi_in_a_glass.jpg",
+  "author": "Kyu3a",
+  "licence": "CC BY-SA 4.0"
+ },
+ "camphor": {
+  "image": "/img/art-camphor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Camphor_Cubes.jpg",
+  "author": "Salil Kumar Mukherjee",
+  "licence": "CC BY-SA 4.0"
+ },
+ "candles": {
+  "image": "/img/art-candles.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg",
+  "author": "LA2",
+  "licence": "CC BY-SA 3.0"
+ },
+ "candy": {
+  "image": "/img/art-candy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HardCandy.jpg",
+  "author": "Adam Zivner",
+  "licence": "CC BY-SA 3.0"
+ },
+ "cashew": {
+  "image": "/img/art-cashew.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cashew_nuts_in_West_Bengal_of_India.jpg",
+  "author": "Billjones94",
+  "licence": "CC BY-SA 4.0"
+ },
+ "chana": {
+  "image": "/img/art-chana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+  "author": "AlixSaz",
+  "licence": "CC BY-SA 4.0"
+ },
+ "cheese": {
+  "image": "/img/art-cheese.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:White_cheddar_cheese_sliced_CNE.jpg",
+  "author": "CNEcija12345",
+  "licence": "CC BY-SA 4.0"
+ },
+ "chocolate": {
+  "image": "/img/art-chocolate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg",
+  "author": "Lynnereal",
+  "licence": "CC BY-SA 4.0"
+ },
+ "cinnamon": {
+  "image": "/img/art-cinnamon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+  "author": "Simon A. Eugster",
+  "licence": "CC BY-SA 3.0"
+ },
+ "cleaner": {
+  "image": "/img/art-cleaner.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Window_cleaner_and_an_empty_spray_bottle.jpg",
+  "author": "Corn cheese",
+  "licence": "CC BY 4.0"
+ },
+ "clingfilm": {
+  "image": "/img/art-clingfilm.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pvc-Film.jpg",
+  "author": "Luccadomina",
+  "licence": "CC BY-SA 4.0"
+ },
+ "cloth": {
+  "image": "/img/art-cloth.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Microfibre_cloth.jpg",
+  "author": "Polyesterchen",
+  "licence": "Public domain"
+ },
+ "cloves": {
+  "image": "/img/art-cloves.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Go%C5%BAdziki.jpg",
+  "author": "Jacek Halicki",
+  "licence": "CC BY-SA 4.0"
+ },
+ "coconutbroom": {
+  "image": "/img/art-coconutbroom.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Balais-Sri_Lanka.JPG",
+  "author": "Ji-Elle",
+  "licence": "CC BY-SA 3.0"
+ },
+ "cola": {
+  "image": "/img/art-cola.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_Cola.jpg",
+  "author": "Cocktailmarler",
+  "licence": "CC BY-SA 4.0"
+ },
+ "cookingoil": {
+  "image": "/img/art-cookingoil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg",
+  "author": "Lemone",
+  "licence": "CC BY-SA 4.0"
+ },
+ "corn": {
+  "image": "/img/art-corn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweet_Corns.jpg",
+  "author": "HitroMilanese",
+  "licence": "CC BY-SA 3.0"
+ },
+ "cream": {
+  "image": "/img/art-cream.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cold_Cream-2.jpg",
+  "author": "BD2412",
+  "licence": "Public domain"
+ },
+ "cuminpowder": {
+  "image": "/img/art-cuminpowder.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dried_cumin_seeds.jpg",
+  "author": "Fumikas Sagisavas",
+  "licence": "CC0"
+ },
+ "curd": {
+  "image": "/img/art-curd.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Curd_in_a_traditional_Manipuri_earthen_pot.JPG",
+  "author": "Goumisao",
+  "licence": "CC BY-SA 4.0"
+ },
+ "dates": {
+  "image": "/img/art-dates.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_closeup_of_Dates.JPG",
+  "author": "Thamizhpparithi Maari",
+  "licence": "CC BY-SA 3.0"
+ },
+ "diapers": {
+  "image": "/img/art-diapers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+  "author": "Coop41",
+  "licence": "Public domain"
+ },
+ "diya": {
+  "image": "/img/art-diya.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diya_set_in_a_rangoli.jpg",
+  "author": "siddarth varanasi",
+  "licence": "CC BY 2.0"
+ },
+ "dryfruit": {
+  "image": "/img/art-dryfruit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DriedfruitS.jpg",
+  "author": "Gilabrand (talk)",
+  "licence": "CC BY 3.0"
+ },
+ "facewash": {
+  "image": "/img/art-facewash.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cold_Cream-2.jpg",
+  "author": "BD2412",
+  "licence": "Public domain"
+ },
+ "fenugreek": {
+  "image": "/img/art-fenugreek.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fenugreek_Seeds_01.jpg",
+  "author": "சந்திரகலா",
+  "licence": "CC BY-SA 4.0"
+ },
+ "foilbowl": {
+  "image": "/img/art-foilbowl.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aluminio.jpg",
+  "author": "MdeVicente",
+  "licence": "CC0"
+ },
+ "freshener": {
+  "image": "/img/art-freshener.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Febreze_air_fresheners.JPG",
+  "author": "KRoock74",
+  "licence": "CC BY-SA 3.0"
+ },
+ "fries": {
+  "image": "/img/art-fries.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Potato_wedges_with_mayonnaise.jpg",
+  "author": "Pravito",
+  "licence": "CC BY-SA 4.0"
+ },
+ "fryums": {
+  "image": "/img/art-fryums.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fryums_-_03.jpg",
+  "author": "Dharmadhyaksha",
+  "licence": "CC BY-SA 4.0"
+ },
+ "garbagebag": {
+  "image": "/img/art-garbagebag.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trash_bin_in_Paris.jpg",
+  "author": "Daniel Stockman",
+  "licence": "CC BY-SA 2.0"
+ },
+ "gavvalu": {
+  "image": "/img/art-gavvalu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweet_gavvalu_27.11.13._(1).JPG",
+  "author": "Bhaskaranaidu",
+  "licence": "CC BY-SA 3.0"
+ },
+ "ghee": {
+  "image": "/img/art-ghee.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghee_Leila.JPG",
+  "author": "Midori",
+  "licence": "CC BY 3.0"
+ },
+ "gingerpaste": {
+  "image": "/img/art-gingerpaste.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ginger_Garlic_Paste.jpg",
+  "author": "Krunal7777",
+  "licence": "CC BY-SA 4.0"
+ },
+ "greentea": {
+  "image": "/img/art-greentea.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teabag_with_green_tag.jpg",
+  "author": "Jan Mesaros https://pixabay.com/users/humusak-137455/",
+  "licence": "CC0"
+ },
+ "gulabjamun": {
+  "image": "/img/art-gulabjamun.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
+  "author": "Sapra5379",
+  "licence": "CC BY-SA 4.0"
+ },
+ "gum": {
+  "image": "/img/art-gum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chewing_gum_stick.jpg",
+  "author": "Lusheeta",
+  "licence": "CC BY-SA 3.0"
+ },
+ "haircolor": {
+  "image": "/img/art-haircolor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hair_dyes_in_tubes_for_hair_colouring,_in_a_shelf_of_a_hair_salon_in_Germany.jpg",
+  "author": "Pittigrilli",
+  "licence": "CC BY-SA 4.0"
+ },
+ "hairoil": {
+  "image": "/img/art-hairoil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconut_oil_bottle_in_the_background_of_dried_coconuts_from_Kaleeswari_Farm.jpg",
+  "author": "deadrat",
+  "licence": "CC BY-SA 4.0"
+ },
+ "halwa": {
+  "image": "/img/art-halwa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Orient_sweets_(special_halva)_Samarkand,_Siyab.jpg",
+  "author": "Shuhrenataxmedov",
+  "licence": "CC BY-SA 3.0"
+ },
+ "hing": {
+  "image": "/img/art-hing.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Asafoetida_resin_(Iran).jpg",
+  "author": "Tricholome",
+  "licence": "CC BY-SA 4.0"
+ },
+ "honey": {
+  "image": "/img/art-honey.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_French_monofloral_honey_jars.jpg",
+  "author": "Hayden Soloviev",
+  "licence": "CC BY 4.0"
+ },
+ "icecream": {
+  "image": "/img/art-icecream.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scooping_passionfruit_ice_cream_(4566754508).jpg",
+  "author": "Joy",
+  "licence": "CC BY 2.0"
+ },
+ "jam": {
+  "image": "/img/art-jam.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jam_jar,_Kazakhstan.jpg",
+  "author": "Nurken",
+  "licence": "CC BY-SA 4.0"
+ },
+ "ketchup": {
+  "image": "/img/art-ketchup.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_(cropped).jpg",
+  "author": "Kim Holger Kelting",
+  "licence": "CC BY 4.0"
+ },
+ "lemonsoda": {
+  "image": "/img/art-lemonsoda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_bottled_and_shot_necked_Soda_vendor_-_Jammu.jpg",
+  "author": "Sanu N",
+  "licence": "CC BY-SA 4.0"
+ },
+ "liquidwash": {
+  "image": "/img/art-liquidwash.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taiwanese_washing_powder_bottle_.jpg",
+  "author": "Ria.chien",
+  "licence": "CC BY-SA 4.0"
+ },
+ "lozenge": {
+  "image": "/img/art-lozenge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hustenbonbon.JPG",
+  "author": "Thogru",
+  "licence": "CC BY-SA 3.0"
+ },
+ "maida": {
+  "image": "/img/art-maida.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg",
+  "author": "Veganbaking.net from USA",
+  "licence": "CC BY-SA 2.0"
+ },
+ "maltdrink": {
+  "image": "/img/art-maltdrink.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chocomilkjf.JPG",
+  "author": "Ramon FVelasquez",
+  "licence": "CC BY-SA 3.0"
+ },
+ "mangodrink": {
+  "image": "/img/art-mangodrink.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rubicon_mango_drink.jpg",
+  "author": "Mx. Granger",
+  "licence": "CC0"
+ },
+ "mayo": {
+  "image": "/img/art-mayo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg",
+  "author": "jules",
+  "licence": "CC BY 2.0"
+ },
+ "milkpouch": {
+  "image": "/img/art-milkpouch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gokul_milk_packets.jpg",
+  "author": "Sir Tragedy",
+  "licence": "CC BY-SA 4.0"
+ },
+ "millet": {
+  "image": "/img/art-millet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mongolian_Stir-fried_millet_in_Hohhot.jpg",
+  "author": "Popolon",
+  "licence": "CC BY-SA 4.0"
+ },
+ "mix": {
+  "image": "/img/art-mix.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG",
+  "author": "Soumya dey at English Wikipedia",
+  "licence": "CC BY-SA 3.0"
+ },
+ "mop": {
+  "image": "/img/art-mop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mop,_three_different_mop_handles.jpg",
+  "author": "Bjornwireen",
+  "licence": "Public domain"
+ },
+ "mustardoil": {
+  "image": "/img/art-mustardoil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg",
+  "author": "Lemone",
+  "licence": "CC BY-SA 4.0"
+ },
+ "notebook": {
+  "image": "/img/art-notebook.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Notebooks.jpg",
+  "author": "L.Marie",
+  "licence": "CC BY 2.0"
+ },
+ "nuggets": {
+  "image": "/img/art-nuggets.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_nuggets_on_a_plate.jpg",
+  "author": "Jiafei Slay Queen",
+  "licence": "CC0"
+ },
+ "oats": {
+  "image": "/img/art-oats.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Haferflocken.jpg",
+  "author": "User:MarkusHagenlocher",
+  "licence": "CC BY-SA 3.0"
+ },
+ "ors": {
+  "image": "/img/art-ors.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oral_rehydration_salts_(ORS)_-_Packet.jpg",
+  "author": "Cjp24",
+  "licence": "CC BY-SA 4.0"
+ },
+ "pads": {
+  "image": "/img/art-pads.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sanitary_towel.jpg",
+  "author": "unknown",
+  "licence": "CC BY-SA 3.0"
+ },
+ "papad": {
+  "image": "/img/art-papad.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stack_of_papadums.jpg",
+  "author": "Windell H. Oskay",
+  "licence": "CC BY 2.5"
+ },
+ "parotta": {
+  "image": "/img/art-parotta.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parotta_1.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "licence": "CC BY-SA 4.0"
+ },
+ "pbutter": {
+  "image": "/img/art-pbutter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peanut_butter_glass.jpg",
+  "author": "Shisma",
+  "licence": "CC BY 4.0"
+ },
+ "peas": {
+  "image": "/img/art-peas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dried_Green_Peas.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "licence": "CC BY-SA 4.0"
+ },
+ "pickle": {
+  "image": "/img/art-pickle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chilli_pickle_in_a_plate_2.jpg",
+  "author": "Suyash.dwivedi",
+  "licence": "CC BY-SA 4.0"
+ },
+ "pistachio": {
+  "image": "/img/art-pistachio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pistachio_vera.jpg",
+  "author": "THOR",
+  "licence": "CC BY 2.0"
+ },
+ "podi": {
+  "image": "/img/art-podi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chutney_Powder_(Chutney_Pudi).jpg",
+  "author": "Talupu",
+  "licence": "CC BY-SA 4.0"
+ },
+ "polish": {
+  "image": "/img/art-polish.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Window_cleaner_and_an_empty_spray_bottle.jpg",
+  "author": "Corn cheese",
+  "licence": "CC BY 4.0"
+ },
+ "ragiflour": {
+  "image": "/img/art-ragiflour.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragi_millet_flour.jpg",
+  "author": "Medhi jyoti",
+  "licence": "CC BY-SA 4.0"
+ },
+ "rajma": {
+  "image": "/img/art-rajma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kidney_beans_2.jpg",
+  "author": "Tiia Monto",
+  "licence": "CC BY-SA 4.0"
+ },
+ "redrice": {
+  "image": "/img/art-redrice.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rice,_red-rice,_AIVANAM-like.JPG",
+  "author": "Sengai Podhuvan",
+  "licence": "CC BY-SA 3.0"
+ },
+ "roasted": {
+  "image": "/img/art-roasted.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leblebi.jpg",
+  "author": "Physicistjedi",
+  "licence": "Public domain"
+ },
+ "rocksalt": {
+  "image": "/img/art-rocksalt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Halit_(NaCl)_-_Kopalnia_soli_Wieliczka,_Polska.jpg",
+  "author": "Lech Darski",
+  "licence": "CC BY-SA 4.0"
+ },
+ "rocksugar": {
+  "image": "/img/art-rocksugar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kandiszucker_--_2018_--_3588.jpg",
+  "author": "Dietmar Rabich",
+  "licence": "CC BY-SA 4.0"
+ },
+ "rodent": {
+  "image": "/img/art-rodent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg",
+  "author": "Evan-Amos",
+  "licence": "Public domain"
+ },
+ "salami": {
+  "image": "/img/art-salami.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Salami_aka.jpg",
+  "author": "André Karwath aka Aka",
+  "licence": "CC BY-SA 2.5"
+ },
+ "sandal": {
+  "image": "/img/art-sandal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sandal_and_tulsi_wood_cut_pieceU.jpg",
+  "author": "Nistha.aslp",
+  "licence": "CC BY-SA 4.0"
+ },
+ "scrubber": {
+  "image": "/img/art-scrubber.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SOS_brand_steel_wool_with_soap,_Canada,_2026-03-08.jpg",
+  "author": "Chris Woodrich",
+  "licence": "CC BY-SA 4.0"
+ },
+ "sesameoil": {
+  "image": "/img/art-sesameoil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sesame_oil.jpg",
+  "author": "Mariko GODA",
+  "licence": "CC BY-SA 3.0"
+ },
+ "shampoo": {
+  "image": "/img/art-shampoo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_shampoo_bottle.jpg",
+  "author": "Mezoneni",
+  "licence": "CC BY-SA 4.0"
+ },
+ "shavingcream": {
+  "image": "/img/art-shavingcream.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crema_para_afeitar.JPG",
+  "author": "CoffeeAddict",
+  "licence": "CC BY 3.0"
+ },
+ "soapnut": {
+  "image": "/img/art-soapnut.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reetha.JPG",
+  "author": "Miansari66",
+  "licence": "Public domain"
+ },
+ "soya": {
+  "image": "/img/art-soya.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Soja_texturiert.jpg",
+  "author": "Elke Wetzig (Elya)",
+  "licence": "CC BY-SA 3.0"
+ },
+ "spray": {
+  "image": "/img/art-spray.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Window_cleaner_and_an_empty_spray_bottle.jpg",
+  "author": "Corn cheese",
+  "licence": "CC BY 4.0"
+ },
+ "syrup": {
+  "image": "/img/art-syrup.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sharbat.JPG",
+  "author": "fa:User:دانقولا",
+  "licence": "Public domain"
+ },
+ "talc": {
+  "image": "/img/art-talc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:4711_Talcum_Puder_BW_2025-07-05_17-49-38.jpg",
+  "author": "Berthold Werner",
+  "licence": "CC BY-SA 4.0"
+ },
+ "tape": {
+  "image": "/img/art-tape.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adhesive_tapes_clear.JPG",
+  "author": "BarberJP",
+  "licence": "Public domain"
+ },
+ "toiletroll": {
+  "image": "/img/art-toiletroll.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toiletpapier_(Gobran111).jpg",
+  "author": "Brandon Blinkenberg",
+  "licence": "CC BY 2.5"
+ },
+ "tomatopaste": {
+  "image": "/img/art-tomatopaste.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_paste_on_spoon.jpg",
+  "author": "SKopp",
+  "licence": "CC BY-SA 3.0"
+ },
+ "toothpaste": {
+  "image": "/img/art-toothpaste.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg",
+  "author": "Thegreenj",
+  "licence": "CC BY-SA 3.0"
+ },
+ "toothpowder": {
+  "image": "/img/art-toothpowder.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PolvoDentrifrico.JPG",
+  "author": "Botica Iturbide",
+  "licence": "CC BY 3.0"
+ },
+ "upma": {
+  "image": "/img/art-upma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Upma_South_India.JPG",
+  "author": "Intodustin",
+  "licence": "CC BY-SA 4.0"
+ },
+ "vaporizer": {
+  "image": "/img/art-vaporizer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gfp-air-refresher.jpg",
+  "author": "Yinan Chen",
+  "licence": "Public Domain"
+ },
+ "vermicelli": {
+  "image": "/img/art-vermicelli.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vermicelli_Upma_in_North_India.jpg",
+  "author": "Ravi Dwivedi",
+  "licence": "CC BY-SA 4.0"
+ },
+ "vinegar": {
+  "image": "/img/art-vinegar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eguilles_20110828_14.jpg",
+  "author": "Georges Seguin (Okki)",
+  "licence": "CC BY-SA 3.0"
+ },
+ "watercan": {
+  "image": "/img/art-watercan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Clickon_Water_Dispenser.jpg",
+  "author": "Kskhh",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wicks": {
+  "image": "/img/art-wicks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Docht_einer_Kerze_2008-01-18.jpg",
+  "author": "Henry Mühlpfordt",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wipes": {
+  "image": "/img/art-wipes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erfrischungstuch.jpg",
+  "author": "joho345",
+  "licence": "CC BY-SA 3.0"
+ },
+ "jeera": {
+  "image": "/img/art-jeera.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dried_cumin_seeds.jpg",
+  "author": "Fumikas Sagisavas",
+  "licence": "CC0"
+ }
+}

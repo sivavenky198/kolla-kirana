@@ -1,0 +1,15 @@
+{
+  "name": "kolla-kirana",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kolla Butchu Raju Kirana Shop: online ordering and owner dashboard",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test",
+    "seed": "node --env-file-if-exists=.env scripts/seed-supabase.js",
+    "build": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}

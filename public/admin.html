@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owner dashboard | Kolla Butchu Raju Kirana Shop</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..100,400..800&display=swap">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <form id="login" class="login" hidden>
+    <h1>Owner sign in</h1>
+    <p class="muted">Kolla Butchu Raju Kirana Shop</p>
+    <label>Username <input name="user" autocomplete="username" required></label>
+    <label>Password <input name="pass" type="password" autocomplete="current-password" required></label>
+    <p id="loginError" class="error" role="alert"></p>
+    <button class="pill">Sign in</button>
+  </form>
+
+  <div id="app" class="app" hidden>
+    <nav>
+      <p class="who"><span aria-hidden="true">క</span><b>Kolla Butchu Raju Kirana Shop</b></p>
+      <a href="#orders">Orders</a>
+      <a href="#products">Products &amp; Prices</a>
+      <a href="#inventory">Inventory Alerts</a>
+      <a href="#selling">Top Selling</a>
+      <a href="#searches">Search Insights</a>
+      <a href="/" target="_blank" rel="noopener">View shop</a>
+      <button id="alerts" class="pill" type="button">Turn on order sound</button>
+      <button id="logout" class="pill ghost" type="button">Sign out</button>
+    </nav>
+    <main>
+      <header>
+        <h1 id="heading">Orders</h1>
+        <p id="takeaway" aria-live="polite"></p>
+        <p id="problem" class="error" role="alert"></p>
+      </header>
+
+      <section id="orders" aria-label="Orders">
+        <div id="kpis" class="kpis"></div>
+        <h2>Open orders</h2>
+        <div id="board" class="board"></div>
+        <h2>All orders</h2>
+        <div class="card scroll"><table id="table"></table></div>
+      </section>
+
+      <section id="products" aria-label="Products and prices" hidden>
+        <div class="tools">
+          <label>Search <input id="pSearch" type="search" placeholder="Brand, product or size" autocomplete="off"></label>
+          <label>Show <select id="pFilter">
+            <option value="all">All products</option>
+            <option value="default">Still on starting price</option>
+            <option value="nopic">Needs a real photo</option>
+            <option value="out">Out of stock</option>
+          </select></label>
+          <a class="pill ghost" href="/api/admin/products.csv">Export CSV</a>
+          <label class="pill ghost file">Import CSV <input id="csv" type="file" accept=".csv,text/csv"></label>
+          <button id="addToggle" class="pill" type="button">+ Add New Product</button>
+        </div>
+        <p id="pState" class="state" role="status"></p>
+        <form id="add" class="card grid-form" hidden>
+          <label>Brand <input name="brand" maxlength="60" placeholder="Blank for loose goods"></label>
+          <label>Product name * <input name="name" maxlength="80" required></label>
+          <label>Pack size * <input name="size" maxlength="30" placeholder="500g" required></label>
+          <label>Category <select name="cat" id="addCat"></select></label>
+          <label>Selling price ₹ * <input name="price" type="number" min="1" max="99999" required></label>
+          <label>MRP ₹ <input name="mrp" type="number" min="0" max="99999"></label>
+          <label>Stock qty <input name="stock" type="number" min="0" max="99999" placeholder="Not counted"></label>
+          <label>Veg mark <select name="veg"><option value="0">None</option><option value="1">Vegetarian</option><option value="2">Non-vegetarian</option></select></label>
+          <label>Image URL <input name="image" placeholder="https://…"></label>
+          <button class="pill">Add product</button>
+        </form>
+        <p class="muted">A change is saved as soon as you leave the box. Starting prices are market-range guesses, not your shelf prices: check them. MRP follows the selling price until you type one. Leave stock empty for items you do not count. A photo applies to every pack size of the product.</p>
+        <div class="card scroll"><table id="ptable"></table></div>
+        <p><button id="more" class="pill ghost" type="button" hidden>Show more</button></p>
+      </section>
+
+      <section id="inventory" aria-label="Inventory alerts" hidden>
+        <div id="iKpis" class="kpis"></div>
+        <p class="muted">Only products with a stock quantity are counted. Give a quantity in Products &amp; Prices.</p>
+        <p><button id="print" class="pill ghost noprint" type="button">Print reorder list</button></p>
+        <div class="card scroll"><h2>Out of stock</h2><table id="outTable"></table></div>
+        <div class="card scroll"><h2>Low stock (5 or fewer)</h2><table id="lowTable"></table></div>
+        <div class="card scroll"><h2>All counted stock</h2><table id="stockTable"></table></div>
+      </section>
+
+      <section id="selling" aria-label="Top selling" hidden>
+        <div id="sKpis" class="kpis"></div>
+        <div class="charts">
+          <article class="card"><h2>Sales, last 7 days</h2><div id="bars"></div></article>
+          <article class="card"><h2>Best-selling products, 30 days</h2><div id="top"></div></article>
+          <article class="card"><h2>Categories by revenue, 30 days</h2><div id="topCats"></div></article>
+        </div>
+      </section>
+
+      <section id="searches" aria-label="Search insights" hidden>
+        <div class="charts">
+          <article class="card"><h2>Top searched terms</h2><table id="topSearch"></table></article>
+          <article class="card"><h2>Searches that found nothing</h2><p class="muted">Customers want these and your shop does not list them.</p><table id="zeroSearch"></table></article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "Kolla Butchu Raju Kirana Shop",
+  "nameTe": "కొల్లా బుచ్చిరాజు కిరాణా షాప్",
+  "phone": "+91 92475 75532",
+  "address": "Mpl corp, 10-47-41, Kanithi Rd, Greater, Gajuwaka, Andhra Pradesh 530026, India",
+  "hours": "Closes at 10 PM",
+  "upiId": "",
+  "deliveryFee": 40,
+  "pincodes": [],
+  "maxKgPerTrip": 5,
+  "deliveryBadge": "Delivery in 15 mins",
+  "freeDeliveryAbove": 499,
+  "areas": [
+    "Gajuwaka",
+    "New Gajuwaka",
+    "Kurmannapalem",
+    "Sheela Nagar",
+    "Akkireddypalem",
+    "Scindia",
+    "Malkapuram",
+    "Pedagantyada",
+    "Other area in Vizag"
+  ]
+}

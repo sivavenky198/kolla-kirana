@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track your order | Kolla Butchu Raju Kirana Shop</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a5c38">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..100,400..800&display=swap">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header><div class="top"><a class="logo" href="/"><b lang="te">కొల్లా బుచ్చిరాజు కిరాణా షాప్</b><span>Kolla Butchu Raju Kirana Shop</span></a></div></header>
+  <main class="slip">
+    <h1>Track your order</h1>
+    <form id="find" class="box">
+      <label for="key">Order ID or mobile number</label>
+      <input id="key" autocomplete="off" maxlength="16" placeholder="e.g. K7F3Q9PD or 98765 43210" required>
+      <button class="place">Show status</button>
+      <p class="err" id="err" role="alert"></p>
+    </form>
+    <div class="box" id="order" hidden>
+      <h2 id="head" aria-live="polite"></h2>
+      <ol id="steps" class="steps"></ol>
+      <p id="rider"></p>
+      <a id="pay" class="place" hidden></a>
+      <p id="payNote" class="note"></p>
+      <ol id="lines" class="lines"></ol>
+      <dl id="sums"></dl>
+      <p id="help" class="note"></p>
+    </div>
+    <div class="box" id="mine" hidden></div>
+    <p><a href="/">Back to the shop</a></p>
+    <p><a class="owner" href="/admin">Owner Login</a></p>
+  </main>
+  <script src="/track.js"></script>
+</body>
+</html>

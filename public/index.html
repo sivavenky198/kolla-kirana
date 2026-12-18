@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!--head-->
+  <meta name="theme-color" content="#0a5c38">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a5c38'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23ffc62b'%3E%E0%B0%95%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..100,400..800&display=swap">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body data-page="__PAGE__">
+<header>
+  <div class="top">
+    <a class="logo" href="/"><b lang="te">కొల్లా బుచ్చిరాజు కిరాణా షాప్</b><span>Kolla Butchu Raju Kirana Shop</span></a>
+    <div class="where"><b id="eta">Home delivery</b><span id="fee">Rapido delivery ₹40</span></div>
+    <div class="search"><label class="sr" for="q">Search by brand, product or category</label>
+      <input id="q" type="search" autocomplete="off" maxlength="40" placeholder="Search &quot;biscuits&quot;, &quot;Amul&quot;, &quot;dal&quot;…"></div>
+    <a class="tracklink" href="/track">Track order</a>
+    <button class="cartbtn" id="cartBtn" type="button" aria-haspopup="dialog"><small id="cartCount">0 items</small><span id="cartTotal">₹0</span></button>
+  </div>
+  <nav class="cats" id="pills" aria-label="Categories"></nav>
+</header>
+
+<section class="home" id="home">
+  <div class="hero">
+    <h1>Kolla Butchu Raju Kirana Shop</h1>
+    <p>Groceries and daily essentials in Gajuwaka, Visakhapatnam. Order online, we pack it and send it with a Rapido rider.</p>
+    <p class="hero-actions"><a class="solid" href="/shop">Shop all products</a><a class="outline" href="/track">Track my order</a></p>
+  </div>
+  <nav class="icons" id="icons" aria-label="Shop by category"></nav>
+  <div id="rails"></div>
+</section>
+
+<div class="wrap" id="browse">
+  <aside id="side" aria-label="Categories"></aside>
+  <main>
+    <div class="chips" id="subs" aria-label="Sub-categories"></div>
+    <div class="chips" id="brands" aria-label="Brands"></div>
+    <h2 id="heading">Loading products…</h2>
+    <ul class="grid" id="grid"></ul>
+    <div id="sentinel"></div>
+  </main>
+</div>
+
+<footer>
+  <h2>Kolla Butchu Raju Kirana Shop, Visakhapatnam</h2>
+  <p id="foot"></p>
+  <p>A picture with a brand tag shows the kind of item, not that brand's pack.</p>
+  <p><a href="/">Home</a> · <a href="/shop">All products</a> · <a href="/track">Track order</a> · <a href="/credits">Photo credits</a> · <a class="owner" href="/admin">Owner Login</a></p>
+  <noscript><p>Turn on JavaScript to order online, or call the shop.</p></noscript>
+</footer>
+
+<button class="bar" id="bar" type="button" hidden><span id="barText"></span><span>View cart ›</span></button>
+
+<dialog class="drawer" id="drawer" aria-label="Your cart">
+  <div class="dhead"><h2 id="dtitle">Your cart</h2><button class="x" type="button" id="close" aria-label="Close cart">×</button></div>
+  <form class="dform" id="checkout">
+    <div class="dbody">
+      <div class="box" id="free"></div>
+      <div class="box" id="lines"></div>
+      <div class="box" id="bill"></div>
+      <div class="box">
+        <label>Name *<input name="name" autocomplete="name" maxlength="60" required></label>
+        <label>Mobile number *<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="16" required></label>
+        <label>Area<select name="area" id="area"></select></label>
+        <label>Address / landmark *<textarea name="address" rows="2" autocomplete="street-address" maxlength="300" required></textarea></label>
+        <label>Notes for the shop<input name="note" maxlength="200"></label>
+        <fieldset><legend>Pay on delivery by</legend>
+          <label class="radio"><input type="radio" name="payment" value="cod" checked> Cash</label>
+          <label class="radio"><input type="radio" name="payment" value="upi"> UPI</label>
+        </fieldset>
+      </div>
+    </div>
+    <div class="dfoot"><p class="err" id="err" role="alert"></p><button class="place" id="order">Place order</button></div>
+  </form>
+  <div class="dbody" id="placed" hidden></div>
+</dialog>
+
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Render Blueprint: New + > Blueprint > choose this repository. Render asks for the values marked sync: false.
+# Free plan, no disk: orders, prices, stock, searches and uploaded photos live in Supabase (see DEPLOY.md).
+services:
+  - type: web
+    name: kolla-kirana
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: node server.js
+    healthCheckPath: /robots.txt
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ADMIN_USER
+        sync: false
+      - key: ADMIN_PASS
+        sync: false
+      # Your web address, e.g. https://yourshop.in. Leave empty to use the address Render gives the service.
+      - key: SITE_URL
+        sync: false

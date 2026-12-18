@@ -1,0 +1,590 @@
+﻿id,brand,product_name,category,current_status
+parle-magix,Parle,Magix Cream Biscuits,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g01-visakha-dairy-fresh-milk-pouch-0,Visakha Dairy,Fresh Milk Pouch,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g01-jersey-fresh-milk-pouch-0,Jersey,Fresh Milk Pouch,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g01-tirumala-fresh-milk-pouch-0,Tirumala,Fresh Milk Pouch,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g01-sangam-dairy-fresh-milk-pouch-0,Sangam Dairy,Fresh Milk Pouch,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g01-dodla-fresh-milk-pouch-0,Dodla,Fresh Milk Pouch,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g01-amul-taaza-uht-toned-milk-0,Amul Taaza,UHT Toned Milk,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g02-visakha-dairy-thick-perugu-curd-0,Visakha Dairy,Thick Perugu (Curd),"Dairy, Bakery & Breakfast",shared item photo with brand label
+g02-visakha-dairy-majjiga-buttermilk-0,Visakha Dairy,Majjiga (Buttermilk),"Dairy, Bakery & Breakfast",shared item photo with brand label
+g02-jersey-fresh-curd-0,Jersey,Fresh Curd,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g02-tirumala-set-curd-0,Tirumala,Set Curd,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g02-tirumala-buttermilk-0,Tirumala,Buttermilk,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g02-nestl-a-flavoured-lassi-0,Nestlé a+,Flavoured Lassi,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g03-amul-salted-butter-0,Amul,Salted Butter,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g03-milky-mist-malai-paneer-0,Milky Mist,Malai Paneer,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g03-visakha-dairy-cooking-paneer-0,Visakha Dairy,Cooking Paneer,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g03-gowardhan-cow-paneer-0,Gowardhan,Cow Paneer,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g03-gowardhan-cheese-0,Gowardhan,Cheese,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g03-go-cheese-cheddar-slices-0,Go Cheese,Cheddar Slices,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-britannia-brown-bread-0,Britannia,Brown Bread,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-modern-white-bread-0,Modern,White Bread,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-modern-pav-buns-0,Modern,Pav Buns,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-english-oven-multigrain-bread-0,English Oven,Multigrain Bread,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-english-oven-burger-buns-0,English Oven,Burger Buns,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-karachi-bakery-fruit-rusk-0,Karachi Bakery,Fruit Rusk,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-local-vizag-bakeries-sri-krishna-fresh-bread-0,Local Vizag Bakeries,Sri Krishna Fresh Bread,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g04-local-vizag-bakeries-spencer-fresh-bread-0,Local Vizag Bakeries,Spencer Fresh Bread,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g05-suguna-nutri-eggs-0,Suguna,Nutri Eggs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g05-suguna-active-eggs-0,Suguna,Active Eggs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g05-sneha-farm-fresh-white-eggs-0,Sneha,Farm Fresh White Eggs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g05-eggoz-uv-sanitized-white-eggs-0,Eggoz,UV Sanitized White Eggs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g05-eggoz-uv-sanitized-brown-eggs-0,Eggoz,UV Sanitized Brown Eggs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g05-local-poultry-trays-east-godavari-eggs-0,Local Poultry Trays,East Godavari Eggs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g05-local-poultry-trays-anakapalle-eggs-0,Local Poultry Trays,Anakapalle Eggs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g06-id-fresh-vada-batter-0,iD Fresh,Vada Batter,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g06-mtr-3-minute-instant-batter-0,MTR,3-Minute Instant Batter,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g06-rishta-stone-ground-batter-0,Rishta,Stone-Ground Batter,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g06-local-vizag-pouches-hygienic-idli-dosa-batter-0,Local Vizag Pouches,Hygienic Idli Dosa Batter,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g07-safal-mother-dairy-frozen-corn-0,Safal (Mother Dairy),Frozen Corn,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g07-itc-master-chef-aloo-tikki-0,ITC Master Chef,Aloo Tikki,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g07-itc-master-chef-potato-wedges-0,ITC Master Chef,Potato Wedges,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g07-godrej-yummiez-veg-nuggets-0,Godrej Yummiez,Veg Nuggets,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g07-sumeru-malabar-parotta-0,Sumeru,Malabar Parotta,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g07-sumeru-frozen-snacks-0,Sumeru,Frozen Snacks,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g07-venky-s-chicken-salami-0,Venky's,Chicken Salami,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-kwality-wall-s-family-tub-0,Kwality Wall's,Family Tub,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-amul-real-milk-tub-0,Amul,Real Milk Tub,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-arun-icecreams-ice-cream-cones-0,Arun Icecreams,Ice Cream Cones,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-arun-icecreams-ice-cream-tubs-0,Arun Icecreams,Ice Cream Tubs,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-cream-bell-ice-cream-cups-0,Cream Bell,Ice Cream Cups,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-cream-bell-party-pack-0,Cream Bell,Party Pack,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-havmor-choco-bars-0,Havmor,Choco Bars,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-havmor-family-brick-0,Havmor,Family Brick,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-vadilal-flingo-cones-0,Vadilal,Flingo Cones,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g08-vadilal-cassata-0,Vadilal,Cassata,"Dairy, Bakery & Breakfast",shared item photo with brand label
+g09-india-gate-kolam-rice-0,India Gate,Kolam Rice,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g09-fortune-steam-sona-masoori-rice-0,Fortune,Steam Sona Masoori Rice,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g09-lal-qilla-aged-sona-masoori-rice-0,Lal Qilla,Aged Sona Masoori Rice,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g09-nellore-eg-loose-old-crop-rice-0,Nellore / EG Loose,Old Crop Rice,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g10-kohinoor-tibar-basmati-0,Kohinoor,Tibar Basmati,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g10-fortune-biryani-extra-long-grain-basmati-0,Fortune Biryani,Extra Long Grain Basmati,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g10-unity-everyday-basmati-rice-0,Unity,Everyday Basmati Rice,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g10-24-mantra-organic-organic-brown-rice-0,24 Mantra Organic,Brown Rice,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g10-24-mantra-organic-organic-red-rice-0,24 Mantra Organic,Red Rice,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-fortune-suji-rava-0,Fortune,Suji Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-fortune-idli-rava-0,Fortune,Idli Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-tata-sampann-unpolished-sooji-rava-0,Tata Sampann,Unpolished Sooji Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-mtr-roasted-bombay-rava-0,MTR,Roasted Bombay Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-priya-idli-rava-0,Priya,Idli Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-priya-upma-rava-0,Priya,Upma Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-naga-sooji-bombay-rava-0,Naga,Sooji Bombay Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-loose-wholesale-fine-idli-rava-0,Loose Wholesale,Fine Idli Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g11-loose-wholesale-coarse-idli-rava-0,Loose Wholesale,Coarse Idli Rava,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-tata-sampann-thin-poha-0,Tata Sampann,Thin Poha,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-rajdhani-poha-0,Rajdhani,Poha,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-rajdhani-sabudana-0,Rajdhani,Sabudana,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-24-mantra-organic-red-poha-0,24 Mantra,Organic Red Poha,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-24-mantra-organic-white-poha-0,24 Mantra,Organic White Poha,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-loose-staples-atukulu-0,Loose Staples,Atukulu,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-loose-staples-sago-0,Loose Staples,Sago,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g12-loose-staples-borugulu-0,Loose Staples,Borugulu,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g13-patanjali-whole-wheat-navratna-atta-0,Patanjali,Whole Wheat Navratna Atta,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g13-nature-fresh-sampoorna-chakki-atta-0,Nature Fresh,Sampoorna Chakki Atta,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g13-24-mantra-organic-whole-wheat-atta-0,24 Mantra,Organic Whole Wheat Atta,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-fortune-chana-dal-besan-0,Fortune,Chana Dal Besan,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-aachi-rice-flour-0,Aachi,Rice Flour,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-aachi-ragi-flour-0,Aachi,Ragi Flour,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-mtr-rice-flour-0,MTR,Rice Flour,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-mtr-gram-flour-0,MTR,Gram Flour,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-naga-maida-0,Naga,Maida,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-naga-bakery-flour-0,Naga,Bakery Flour,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g14-24-mantra-organic-ragi-flour-0,24 Mantra,Organic Ragi Flour,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-tata-sampann-foxtail-millet-0,Tata Sampann,Foxtail Millet,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-tata-sampann-little-millet-0,Tata Sampann,Little Millet,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-tata-sampann-kodo-millet-0,Tata Sampann,Kodo Millet,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-24-mantra-organic-ragi-0,24 Mantra Organic,Ragi,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-24-mantra-organic-jowar-0,24 Mantra Organic,Jowar,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-24-mantra-organic-bajra-0,24 Mantra Organic,Bajra,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-saffola-active-millets-oats-mix-0,Saffola,Active Millets Oats Mix,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-loose-whole-grains-chollu-ragi-0,Loose Whole Grains,Chollu (Ragi),"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-loose-whole-grains-jonnalu-jowar-0,Loose Whole Grains,Jonnalu (Jowar),"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g15-loose-whole-grains-korralu-foxtail-millet-0,Loose Whole Grains,Korralu (Foxtail Millet),"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g16-tata-sampann-unpolished-urad-gota-0,Tata Sampann,Unpolished Urad Gota,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g16-fortune-toor-dal-0,Fortune,Toor Dal,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g16-fortune-split-urad-dal-0,Fortune,Split Urad Dal,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g16-rajdhani-premium-pulses-0,Rajdhani,Premium Pulses,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g16-vijayawada-guntur-loose-unpolished-kandipappu-toor-dal-0,Vijayawada / Guntur Loose,Unpolished Kandipappu (Toor Dal),"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g16-vijayawada-guntur-loose-minapappu-urad-dal-0,Vijayawada / Guntur Loose,Minapappu (Urad Dal),"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g17-24-mantra-organic-pulses-0,24 Mantra,Organic Pulses,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g17-24-mantra-organic-rajma-0,24 Mantra,Organic Rajma,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g17-loose-pulses-kabuli-chana-0,Loose Pulses,Kabuli Chana,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g17-loose-pulses-kala-chana-0,Loose Pulses,Kala Chana,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g17-loose-pulses-pesalu-0,Loose Pulses,Pesalu,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g18-nutrela-soya-soya-mini-granules-0,Nutrela (Soya),Soya Mini Granules,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g18-fortune-soya-badi-0,Fortune,Soya Badi,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g18-tata-sampann-unpolished-raw-peanuts-0,Tata Sampann,Unpolished Raw Peanuts,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g18-loose-staples-verusenaga-groundnuts-0,Loose Staples,Verusenaga (Groundnuts),"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g18-loose-staples-putnalu-roasted-chana-0,Loose Staples,Putnalu (Roasted Chana),"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-madhur-sugar-pure-hygienic-sulphur-free-sugar-0,Madhur Sugar,Pure Hygienic Sulphur-Free Sugar,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-trust-classic-sugar-0,Trust,Classic Sugar,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-trust-brown-sugar-0,Trust,Brown Sugar,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-dabur-honey-100-pure-honey-squeezy-0,Dabur Honey,100% Pure Honey Squeezy,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-dabur-honey-100-pure-honey-jar-0,Dabur Honey,100% Pure Honey Jar,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-saffola-honey-wild-forest-honey-0,Saffola Honey,Wild Forest Honey,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-anakapalle-jaggery-bellam-blocks-0,Anakapalle Jaggery,Bellam Blocks,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-anakapalle-jaggery-jaggery-powder-0,Anakapalle Jaggery,Powder,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g19-loose-sugar-s-30-fine-crystal-sugar-0,Loose Sugar,S-30 Fine Crystal Sugar,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g20-tata-salt-iodized-salt-0,Tata Salt,Iodized Salt,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g20-aashirvaad-salt-iodized-powder-salt-0,Aashirvaad Salt,Iodized Powder Salt,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g20-saffola-salt-salt-plus-low-sodium-0,Saffola Salt,Plus Low Sodium,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g20-nirma-shudh-vacuum-evaporated-salt-0,Nirma Shudh,Vacuum Evaporated Salt,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g20-catch-sendha-namak-0,Catch,Sendha Namak,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g20-loose-crystal-salt-kallu-uppu-0,Loose Crystal Salt,Kallu Uppu,"Rice, Millets, Flours & Pulses",shared item photo with brand label
+g21-saffola-active-blended-oil-0,Saffola,Active Blended Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g21-saffola-gold-blended-oil-0,Saffola,Gold Blended Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g21-gold-drop-sunflower-oil-0,Gold Drop,Sunflower Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g21-priya-refined-sunflower-oil-0,Priya,Refined Sunflower Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g22-freedom-refined-groundnut-oil-0,Freedom,Refined Groundnut Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g22-saffola-total-pro-heart-conscious-oil-0,Saffola Total,Pro Heart Conscious Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g22-vijaya-groundnut-oil-0,Vijaya,Groundnut Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g22-ricela-physically-refined-rice-bran-oil-0,Ricela,Physically Refined Rice Bran Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g22-24-mantra-cold-pressed-groundnut-oil-0,24 Mantra,Cold-Pressed Groundnut Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g23-idhayam-sesame-oil-0,Idhayam,Sesame Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g23-ruchi-gold-refined-palmolein-oil-0,Ruchi Gold,Refined Palmolein Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g23-vijaya-sesame-oil-0,Vijaya,Sesame Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g23-vijaya-palmolein-oil-0,Vijaya,Palmolein Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g23-tilsona-pure-gingelly-oil-0,Tilsona,Pure Gingelly Oil,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g24-grb-pure-cow-ghee-0,GRB,Pure Cow Ghee,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g24-britannia-danedar-pure-ghee-0,Britannia,Danedar Pure Ghee,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g24-visakha-dairy-pure-ghee-0,Visakha Dairy,Pure Ghee,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g24-durga-ghee-agmark-ghee-0,Durga Ghee,Agmark Ghee,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g24-heritage-pure-cow-ghee-0,Heritage,Pure Cow Ghee,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g24-priya-agmark-pure-ghee-0,Priya,Agmark Pure Ghee,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g24-dalda-bakery-shortening-0,Dalda,Bakery Shortening,"Edible Oils, Ghee & Vanaspati",shared item photo with brand label
+g25-aachi-dhaniya-powder-0,Aachi,Dhaniya Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-everest-kashmiri-chilli-powder-0,Everest,Kashmiri Chilli Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-priya-guntur-chilli-powder-0,Priya,Guntur Chilli Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-priya-turmeric-powder-0,Priya,Turmeric Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-telugu-foods-mirchi-powder-0,Telugu Foods,Mirchi Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-telugu-foods-pasupu-turmeric-powder-0,Telugu Foods,Pasupu Turmeric Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-swastik-pure-ground-spices-0,Swastik,Pure Ground Spices,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-guntur-loose-chili-whole-mirchi-0,Guntur Loose Chili,Whole Mirchi,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g25-guntur-loose-chili-custom-ground-mirchi-0,Guntur Loose Chili,Custom Ground Mirchi,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-everest-chicken-masala-0,Everest,Chicken Masala,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-mtr-vangi-bath-powder-0,MTR,Vangi Bath Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-priya-pulihora-mix-0,Priya,Pulihora Mix,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-priya-sambar-powder-0,Priya,Sambar Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-priya-garam-masala-0,Priya,Garam Masala,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-shan-hyderabadi-biryani-masala-0,Shan,Hyderabadi Biryani Masala,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-shan-paneer-mix-0,Shan,Paneer Mix,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g26-suhana-hyderabadi-biryani-masala-0,Suhana,Hyderabadi Biryani Masala,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-everest-shahi-jeera-0,Everest,Shahi Jeera,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-lg-hing-compounded-asafoetida-cake-0,LG Hing,Compounded Asafoetida Cake,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-lg-hing-compounded-asafoetida-powder-0,LG Hing,Compounded Asafoetida Powder,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-ssp-asafoetida-strong-cooking-hing-0,SSP Asafoetida,Strong Cooking Hing,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-loose-whole-spices-avalu-mustard-0,Loose Whole Spices,Avalu (Mustard),"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-loose-whole-spices-jeelakarra-cumin-0,Loose Whole Spices,Jeelakarra (Cumin),"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-loose-whole-spices-lavangam-cloves-0,Loose Whole Spices,Lavangam (Cloves),"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g27-loose-whole-spices-elachi-cardamom-0,Loose Whole Spices,Elachi (Cardamom),"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g28-priya-seedless-tamarind-brick-0,Priya,Seedless Tamarind Brick,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g28-priya-tamarind-paste-0,Priya,Tamarind Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g28-mtr-tamarind-concentrate-paste-0,MTR,Tamarind Concentrate Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g28-24-mantra-organic-seedless-tamarind-0,24 Mantra,Organic Seedless Tamarind,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g28-agency-paderu-loose-seedless-chintapandu-0,Agency / Paderu Loose,Seedless Chintapandu,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g29-dabur-hommade-tomato-paste-0,Dabur Hommade,Tomato Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g29-dabur-hommade-tamarind-paste-0,Dabur Hommade,Tamarind Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g29-priya-ginger-garlic-paste-0,Priya,Ginger-Garlic Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g29-aachi-ginger-garlic-paste-0,Aachi,Ginger-Garlic Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g29-aachi-biryani-paste-0,Aachi,Biryani Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g29-swastik-cooking-paste-0,Swastik,Cooking Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g29-tops-cooking-paste-0,Tops,Cooking Paste,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-priya-avakaya-pickle-0,Priya,Avakaya Pickle,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-priya-magaya-pickle-0,Priya,Magaya Pickle,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-mtr-mixed-veg-pickle-0,MTR,Mixed Veg Pickle,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-mtr-garlic-pickle-0,MTR,Garlic Pickle,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-telugu-foods-avakaya-pickle-0,Telugu Foods,Avakaya Pickle,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-telugu-foods-kandi-podi-0,Telugu Foods,Kandi Podi,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-swagruha-nalla-karam-0,Swagruha,Nalla Karam,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g30-swagruha-podis-0,Swagruha,Podis,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-dr-oetker-funfoods-veg-mayo-0,Dr. Oetker FunFoods,Veg Mayo,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-dr-oetker-funfoods-burger-mayo-0,Dr. Oetker FunFoods,Burger Mayo,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-dr-oetker-funfoods-tandoori-mayo-0,Dr. Oetker FunFoods,Tandoori Mayo,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-hellmann-s-real-mayonnaise-0,Hellmann's,Real Mayonnaise,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-veeba-vinegar-0,Veeba,Vinegar,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-tops-mayonnaise-0,Tops,Mayonnaise,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-tops-pasta-sauce-0,Tops,Pasta Sauce,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g31-tops-vinegar-0,Tops,Vinegar,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g32-kissan-pineapple-jam-0,Kissan,Pineapple Jam,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g32-bisk-farm-chocolate-peanut-butter-0,Bisk Farm,Chocolate Peanut Butter,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g32-myfitness-high-protein-peanut-butter-0,MyFitness,High-Protein Peanut Butter,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-lijjat-papad-urad-papad-0,Lijjat Papad,Urad Papad,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-mtr-plain-appalam-0,MTR,Plain Appalam,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-mtr-pepper-appalam-0,MTR,Pepper Appalam,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-haldiram-s-moong-papad-0,Haldiram's,Moong Papad,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-haldiram-s-urad-papad-0,Haldiram's,Urad Papad,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-priya-appadalu-0,Priya,Appadalu,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-priya-minapa-vadiyalu-0,Priya,Minapa Vadiyalu,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-telugu-foods-appadalu-0,Telugu Foods,Appadalu,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-telugu-foods-minapa-vadiyalu-0,Telugu Foods,Minapa Vadiyalu,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-local-vizag-fryums-colored-rings-0,Local Vizag Fryums,Colored Rings,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-local-vizag-fryums-stars-0,Local Vizag Fryums,Stars,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g33-local-vizag-fryums-vadiyalu-0,Local Vizag Fryums,Vadiyalu,"Spices, Masalas, Pickles & Condiments",shared item photo with brand label
+g34-3-roses-strong-dust-tea-0,3 Roses,Strong Dust Tea,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g34-taj-mahal-rich-leaf-tea-0,Taj Mahal,Rich Leaf Tea,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g34-gemini-tea-strong-dust-tea-0,Gemini Tea,Strong Dust Tea,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g34-lipton-green-tea-bags-honey-lemon-0,Lipton,Green Tea Bags Honey Lemon,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g35-bru-instant-gold-0,Bru Instant,Gold,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g35-nescaf-classic-sunrise-0,Nescafé Classic,Sunrise,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g35-sunrise-chicory-coffee-blend-0,Sunrise,Chicory Coffee Blend,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g35-cothas-south-indian-filter-coffee-0,Cothas,South Indian Filter Coffee,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g35-narasu-s-filter-coffee-powder-0,Narasu's,Filter Coffee Powder,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g36-boost-health-drink-0,Boost,Health Drink,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g36-bournvita-chocolate-health-drink-0,Bournvita,Chocolate Health Drink,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g36-pediasure-kids-complete-nutrition-0,Pediasure,Kids Complete Nutrition,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g36-protinex-adult-protein-0,Protinex,Adult Protein,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g36-ensure-adult-wellness-0,Ensure,Adult Wellness,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g37-thums-up-cola-0,Thums Up,Cola,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g37-coca-cola-classic-cola-0,Coca-Cola,Classic Cola,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g37-7up-lemon-lime-soda-0,7UP,Lemon-Lime Soda,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g37-mountain-dew-citrus-soda-0,Mountain Dew,Citrus Soda,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g38-rasna-summer-concentrate-0,Rasna,Summer Concentrate,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g38-rooh-afza-sharbat-concentrate-0,Rooh Afza,Sharbat Concentrate,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g39-electral-ors-hydration-0,Electral,ORS Hydration,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g39-bailey-packaged-drinking-water-0,Bailey,Packaged Drinking Water,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g39-aquafina-packaged-drinking-water-0,Aquafina,Packaged Drinking Water,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g39-20l-water-cans-bubble-top-water-can-2,20L Water Cans,Bubble Top Water Can,"Tea, Coffee, Beverages & Health Drinks",shared item photo with brand label
+g40-top-ramen-masala-noodles-0,Top Ramen,Masala Noodles,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-bambino-roasted-semiya-0,Bambino,Roasted Semiya,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-bambino-plain-semiya-0,Bambino,Plain Semiya,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-gits-gulab-jamun-mix-0,Gits,Gulab Jamun Mix,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-priya-instant-upma-mix-0,Priya,Instant Upma Mix,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-priya-pulihora-mix-0,Priya,Pulihora Mix,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-aachi-semiya-0,Aachi,Semiya,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-aachi-instant-tiffin-mix-0,Aachi,Instant Tiffin Mix,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-anil-semiya-0,Anil,Semiya,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g41-anil-instant-tiffin-mix-0,Anil,Instant Tiffin Mix,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g42-quaker-oats-quick-cooking-oats-0,Quaker Oats,Quick Cooking Oats,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g42-saffola-oats-plain-oats-0,Saffola Oats,Plain Oats,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g42-bagrry-s-bran-0,Bagrry's,Bran,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g43-britannia-50-50-0,Britannia,50-50,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g44-balaji-wafers-salted-potato-chips-0,Balaji Wafers,Salted Potato Chips,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g44-balaji-wafers-masala-potato-chips-0,Balaji Wafers,Masala Potato Chips,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g44-too-yumm-baked-rings-0,Too Yumm!,Baked Rings,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-haldiram-s-navratan-mixture-0,Haldiram's,Navratan Mixture,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-bikaji-sev-0,Bikaji,Sev,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-balaji-bikaneri-bhujia-0,Balaji,Bikaneri Bhujia,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-telugu-foods-andhra-mixture-0,Telugu Foods,Andhra Mixture,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-telugu-foods-murukku-0,Telugu Foods,Murukku,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-local-vizag-savories-fresh-mixture-0,Local Vizag Savories,Fresh Mixture,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-local-vizag-savories-chegodilu-0,Local Vizag Savories,Chegodilu,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-local-vizag-savories-karapusa-0,Local Vizag Savories,Karapusa,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g45-local-vizag-savories-boondi-0,Local Vizag Savories,Boondi,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g46-parle-kopiko-0,Parle,Kopiko,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g46-center-fresh-chewing-gum-0,Center Fresh,Chewing Gum,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g46-hajmola-regular-digestive-tablets-0,Hajmola,Regular Digestive Tablets,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g46-hajmola-imli-digestive-tablets-0,Hajmola,Imli Digestive Tablets,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-tulsi-cashews-0,Tulsi,Cashews,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-tulsi-pistachios-0,Tulsi,Pistachios,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-tulsi-walnuts-0,Tulsi,Walnuts,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-nutraj-premium-dry-fruits-0,Nutraj,Premium Dry Fruits,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-nutraj-dry-fruit-mix-0,Nutraj,Dry Fruit Mix,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-lion-dates-seedless-dates-0,Lion Dates,Seedless Dates,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-lion-dates-arabian-dates-0,Lion Dates,Arabian Dates,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-palasa-vizag-loose-roasted-cashews-0,Palasa / Vizag Loose,Roasted Cashews,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g47-palasa-vizag-loose-plain-cashews-0,Palasa / Vizag Loose,Plain Cashews,"Ready-to-Cook, Snacks & Confectionery",shared item photo with brand label
+g48-lux-beauty-soap-0,Lux,Beauty Soap,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g48-lifebuoy-germ-protection-soap-0,Lifebuoy,Germ Protection Soap,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g48-dove-moisturizing-bar-0,Dove,Moisturizing Bar,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g48-mysore-sandal-pure-sandalwood-soap-0,Mysore Sandal,Pure Sandalwood Soap,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g49-chik-herbal-shampoo-0,Chik,Herbal Shampoo,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g49-meera-herbal-shikakai-shampoo-0,Meera,Herbal Shikakai Shampoo,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g49-karthika-herbal-shampoo-0,Karthika,Herbal Shampoo,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g49-godrej-expert-rich-cr-me-hair-color-0,Godrej Expert,Rich Crème Hair Color,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g50-navratna-cool-oil-ayurvedic-cooling-oil-0,Navratna Cool Oil,Ayurvedic Cooling Oil,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g50-nihar-shanti-amla-hair-oil-0,Nihar Shanti,Amla Hair Oil,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g51-close-up-everfresh-red-hot-gel-0,Close-Up,Everfresh Red Hot Gel,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g51-sensodyne-sensitivity-relief-toothpaste-0,Sensodyne,Sensitivity Relief Toothpaste,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g51-oral-b-shiny-clean-toothbrush-0,Oral-B,Shiny Clean Toothbrush,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g51-meswak-herbal-toothpaste-0,Meswak,Herbal Toothpaste,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g51-dant-kanti-herbal-toothpaste-0,Dant Kanti,Herbal Toothpaste,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g52-pond-s-white-beauty-cream-0,Pond's,White Beauty Cream,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g52-pond-s-cold-cream-0,Pond's,Cold Cream,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g52-glow-and-lovely-face-wash-0,Glow & Lovely,Face Wash,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g53-pond-s-dreamflower-talc-0,Pond's,Dreamflower Talc,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g53-pond-s-sandal-talc-0,Pond's,Sandal Talc,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g53-dermicool-prickly-heat-cooling-talc-0,Dermicool,Prickly Heat Cooling Talc,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g53-zandu-prickly-heat-cooling-talc-0,Zandu,Prickly Heat Cooling Talc,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g53-cinthol-lime-talc-0,Cinthol,Lime Talc,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g54-gillette-guard-razor-0,Gillette,Guard Razor,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g54-gillette-7-o-clock-blades-0,Gillette,7 O'Clock Blades,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g54-park-avenue-aftershave-0,Park Avenue,Aftershave,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g54-super-max-double-edge-blades-0,Super-Max,Double Edge Blades,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g54-wilkinson-disposable-razors-0,Wilkinson,Disposable Razors,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g54-dettol-antiseptic-shaving-cream-0,Dettol,Antiseptic Shaving Cream,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g54-old-spice-classic-shaving-cream-0,Old Spice,Classic Shaving Cream,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g55-sofy-bodyfit-pads-0,Sofy,Bodyfit Pads,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g55-paree-ultra-thin-pads-0,Paree,Ultra Thin Pads,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g56-pampers-all-round-protection-pants-0,Pampers,All-Round Protection Pants,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g56-mamypoko-pants-extra-absorb-diaper-pants-0,MamyPoko Pants,Extra Absorb Diaper Pants,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g56-huggies-gentle-wipes-0,Huggies,Gentle Wipes,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g56-himalaya-baby-rash-cream-0,Himalaya Baby,Rash Cream,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g56-cerelac-infant-cereal-0,Cerelac,Infant Cereal,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g56-lactogen-infant-milk-formula-0,Lactogen,Infant Milk Formula,"Personal Care, Oral & Baby Essentials",shared item photo with brand label
+g57-rin-refresh-lemon-powder-0,Rin,Refresh Lemon Powder,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g57-wheel-active-2-in-1-powder-0,Wheel,Active 2-in-1 Powder,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g57-ghadi-detergent-powder-0,Ghadi,Detergent Powder,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g57-nirma-detergent-powder-0,Nirma,Detergent Powder,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g57-safed-detergent-powder-0,Safed,Detergent Powder,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g58-rin-bar-brightening-bar-0,Rin Bar,Brightening Bar,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g58-surf-excel-bar-stain-removal-bar-0,Surf Excel Bar,Stain Removal Bar,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g58-wheel-bar-laundry-bar-0,Wheel Bar,Laundry Bar,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g58-ghadi-bar-laundry-bar-0,Ghadi Bar,Laundry Bar,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g58-xxx-bar-detergent-bar-0,XXX Bar,Detergent Bar,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g59-vim-lemon-bar-0,Vim,Lemon Bar,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g59-pril-tamarind-dishwash-liquid-1,Pril,Tamarind Dishwash Liquid,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g59-odopic-dishwash-powder-0,Odopic,Dishwash Powder,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g59-odopic-scrubbers-0,Odopic,Scrubbers,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g59-pitambari-brass-polish-0,Pitambari,Brass Polish,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g60-lizol-pine-disinfectant-0,Lizol,Pine Disinfectant,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g60-domex-thick-bleach-0,Domex,Thick Bleach,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g60-local-phenyl-black-phenyl-0,Local Phenyl,Black Phenyl,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g60-local-phenyl-white-phenyl-0,Local Phenyl,White Phenyl,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g61-odonil-gel-0,Odonil,Gel,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g61-godrej-aer-twist-0,Godrej Aer,Twist,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g61-godrej-aer-matic-spray-0,Godrej Aer,Matic Spray,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g61-ambi-pur-room-gel-freshener-0,Ambi Pur,Room Gel Freshener,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g61-ambi-pur-car-gel-freshener-0,Ambi Pur,Car Gel Freshener,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g61-glade-room-gel-freshener-0,Glade,Room Gel Freshener,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-good-knight-gold-flash-liquid-0,Good Knight,Gold Flash Liquid,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-good-knight-coils-0,Good Knight,Coils,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-good-knight-roll-on-0,Good Knight,Roll-On,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-mortein-insta5-liquid-0,Mortein,Insta5 Liquid,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-hit-red-cockroach-spray-0,Hit,Red Cockroach Spray,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-hit-black-mosquito-spray-0,Hit,Black Mosquito Spray,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-maxo-coils-0,Maxo,Coils,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-ratol-rat-cake-0,Ratol,Rat Cake,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g62-laxmanrekhaa-cockroach-chalk-0,Laxmanrekhaa,Cockroach Chalk,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g63-scotch-brite-floor-wiper-0,Scotch-Brite,Floor Wiper,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g63-spotzero-milton-spin-mop-0,Spotzero (Milton),Spin Mop,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g63-spotzero-milton-microfiber-cleaning-cloth-0,Spotzero (Milton),Microfiber Cleaning Cloth,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g63-local-brooms-kobbari-broom-0,Local Brooms,Kobbari Broom,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g63-local-brooms-phool-broom-0,Local Brooms,Phool Broom,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-cycle-pure-agarbatti-rhythm-0,Cycle Pure Agarbatti,Rhythm,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-cycle-pure-agarbatti-woods-0,Cycle Pure Agarbatti,Woods,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-mangaldeep-itc-sandal-incense-0,Mangaldeep (ITC),Sandal Incense,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-mangaldeep-itc-jasmine-incense-0,Mangaldeep (ITC),Jasmine Incense,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-zed-black-incense-sticks-0,Zed Black,Incense Sticks,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-moksh-incense-sticks-0,Moksh,Incense Sticks,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-moksh-dhoop-cones-0,Moksh,Dhoop Cones,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-parimal-incense-sticks-0,Parimal,Incense Sticks,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-parimal-dhoop-cones-0,Parimal,Dhoop Cones,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-local-puja-items-karpooram-camphor-0,Local Puja Items,Karpooram (Camphor),"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-local-puja-items-cotton-wicks-0,Local Puja Items,Cotton Wicks,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g64-local-puja-items-deepam-oil-0,Local Puja Items,Deepam Oil,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g65-bella-toilet-rolls-0,Bella,Toilet Rolls,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g65-freshwrapp-hindalco-aluminium-foil-0,Freshwrapp (Hindalco),Aluminium Foil,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g65-freshwrapp-hindalco-cling-film-0,Freshwrapp (Hindalco),Cling Film,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g65-disposable-partyware-paper-plates-0,Disposable Partyware,Paper Plates,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g65-disposable-partyware-paper-cups-0,Disposable Partyware,Paper Cups,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g65-disposable-partyware-silver-foil-bowls-0,Disposable Partyware,Silver Foil Bowls,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g66-amrutanjan-headache-and-cold-balm-0,Amrutanjan,Headache & Cold Balm,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g66-vicks-vaporub-cold-and-cough-rub-0,Vicks VapoRub,Cold & Cough Rub,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g66-vicks-inhaler-cold-inhaler-0,Vicks Inhaler,Cold Inhaler,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g66-pudin-hara-digestive-relief-0,Pudin Hara,Digestive Relief,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g66-band-aid-washproof-strips-0,Band-Aid,Washproof Strips,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g66-iodex-pain-relief-balm-0,Iodex,Pain Relief Balm,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g66-strepsils-throat-lozenges-0,Strepsils,Throat Lozenges,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g67-classmate-long-books-0,Classmate,Long Books,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g67-cello-cello-tape-0,Cello,Tape,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g67-syska-led-9w-led-bulb-0,Syska LED,9W LED Bulb,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+g67-syska-led-12w-led-bulb-0,Syska LED,12W LED Bulb,"Home Cleaning, Puja, OTC & Utility",shared item photo with brand label
+rice-sona-5,,Sona Masoori rice,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+atta-1,,Wheat flour,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+rava-500,,Sooji rava,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+poha-500,,Poha,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+rice-raw-5,,BPT raw rice,"Rice, Millets, Flours & Pulses",shared item photo
+rice-boiled-5,,Boiled rice,"Rice, Millets, Flours & Pulses",shared item photo
+rice-idli-1,,Idli rice,"Rice, Millets, Flours & Pulses",shared item photo
+rice-brown-1,,Hand-pounded rice,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+rice-basmati-1,,Basmati rice,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+rice-broken-1,,Broken rice,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+rice-flour-500,,Rice flour,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+maida-500,,Maida,"Rice, Millets, Flours & Pulses",shared item photo
+besan-500,,Gram flour,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+jonna-flour-500,,Jowar flour,"Rice, Millets, Flours & Pulses",shared item photo
+ragi-flour-500,,Ragi flour,"Rice, Millets, Flours & Pulses",shared item photo
+corn-flour-100,,Corn flour,"Rice, Millets, Flours & Pulses",shared item photo
+rava-idli-500,,Idli rava,"Rice, Millets, Flours & Pulses",shared item photo
+rava-wheat-500,,Wheat rava,"Rice, Millets, Flours & Pulses",shared item photo
+semiya-400,,Vermicelli,"Rice, Millets, Flours & Pulses",shared item photo
+puffed-200,,Puffed rice,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+sago-250,,Sago,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+toor-1,,Toor dal,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+urad-500,,Urad dal,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+moong-500,,Moong dal,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+chana-500,,Chana dal,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+urad-whole-500,,Whole black gram,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+moong-whole-500,,Green gram,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+chana-black-500,,Black chana,"Rice, Millets, Flours & Pulses",shared item photo
+kabuli-500,,Kabuli chana,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+bobbarlu-500,,Black-eyed beans,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+ulavalu-500,,Horse gram,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+rajma-500,,Rajma,"Rice, Millets, Flours & Pulses",shared item photo
+peas-500,,Dried peas,"Rice, Millets, Flours & Pulses",shared item photo
+masoor-500,,Masoor dal,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+putnalu-500,,Roasted gram,"Rice, Millets, Flours & Pulses",shared item photo
+peanut-500,,Groundnuts,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+soya-200,,Soya chunks,"Rice, Millets, Flours & Pulses",shared item photo
+korralu-500,,Foxtail millet,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+samalu-500,,Little millet,"Rice, Millets, Flours & Pulses",shared item photo
+arikelu-500,,Kodo millet,"Rice, Millets, Flours & Pulses",shared item photo
+udalu-500,,Barnyard millet,"Rice, Millets, Flours & Pulses",shared item photo
+ragulu-500,,Ragi,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+jonnalu-500,,Jowar,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+sajjalu-500,,Bajra,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+oats-500,,Oats,"Rice, Millets, Flours & Pulses",shared item photo
+gnut-1,,Groundnut oil,"Edible Oils, Ghee & Vanaspati","general photo of this item, not your stock"
+sunf-1,,Sunflower oil,"Edible Oils, Ghee & Vanaspati","general photo of this item, not your stock"
+ricebran-1,,Rice bran oil,"Edible Oils, Ghee & Vanaspati",shared item photo
+palm-1,,Palm oil,"Edible Oils, Ghee & Vanaspati",shared item photo
+sesame-500,,Gingelly oil,"Edible Oils, Ghee & Vanaspati",shared item photo
+mustard-oil-500,,Mustard oil,"Edible Oils, Ghee & Vanaspati",shared item photo
+coconut-oil-500,,Coconut oil,"Edible Oils, Ghee & Vanaspati","general photo of this item, not your stock"
+castor-200,,Castor oil,"Edible Oils, Ghee & Vanaspati","general photo of this item, not your stock"
+vanaspati-500,,Vanaspati,"Edible Oils, Ghee & Vanaspati",shared item photo
+ghee-500,,Ghee,"Edible Oils, Ghee & Vanaspati",shared item photo
+sugar-1,,Sugar,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+jaggery-500,,Jaggery,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+bellam-anakapalle-1,,Anakapalle jaggery,"Rice, Millets, Flours & Pulses",shared item photo
+jaggery-powder-500,,Jaggery powder,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+patika-250,,Rock sugar,"Rice, Millets, Flours & Pulses",shared item photo
+tati-bellam-250,,Palm jaggery,"Rice, Millets, Flours & Pulses","general photo of this item, not your stock"
+honey-250,,Forest honey,"Rice, Millets, Flours & Pulses",shared item photo
+salt-1,,Salt,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+karam-200,,Red chilli powder,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+pasupu-100,,Turmeric powder,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+tamarind-500,,Tamarind,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+aavalu-100,,Mustard seeds,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+jeera-100,,Cumin seeds,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+salt-crystal-1,,Crystal salt,"Spices, Masalas, Pickles & Condiments",shared item photo
+sendha-500,,Rock salt,"Spices, Masalas, Pickles & Condiments",shared item photo
+chilli-dry-250,,Dry red chillies,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+dhaniya-200,,Coriander seeds,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+dhaniya-powder-200,,Coriander powder,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+jeera-powder-100,,Cumin powder,"Spices, Masalas, Pickles & Condiments",shared item photo
+menthulu-100,,Fenugreek seeds,"Spices, Masalas, Pickles & Condiments",shared item photo
+miriyalu-100,,Black pepper,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+vamu-100,,Ajwain,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+sompu-100,,Fennel seeds,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+nuvvulu-250,,Sesame seeds,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+gasagasalu-50,,Poppy seeds,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+lavangalu-50,,Cloves,"Spices, Masalas, Pickles & Condiments",shared item photo
+dalchina-50,,Cinnamon,"Spices, Masalas, Pickles & Condiments",shared item photo
+yelakulu-20,,Cardamom,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+bay-20,,Bay leaves,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+anasa-20,,Star anise,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+inguva-50,,Asafoetida,"Spices, Masalas, Pickles & Condiments",shared item photo
+garam-100,,Garam masala,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+sambar-200,,Sambar powder,"Spices, Masalas, Pickles & Condiments",shared item photo
+rasam-100,,Rasam powder,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+chicken-masala-100,,Chicken masala,"Spices, Masalas, Pickles & Condiments",shared item photo
+mutton-masala-100,,Mutton masala,"Spices, Masalas, Pickles & Condiments",shared item photo
+gg-paste-200,,Ginger garlic paste,"Spices, Masalas, Pickles & Condiments",shared item photo
+vellulli-250,,Garlic,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+kobbari-200,,Dry coconut,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+soda-100,,Baking soda,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+avakaya-300,,Mango pickle,"Spices, Masalas, Pickles & Condiments",shared item photo
+gongura-300,,Gongura pickle,"Spices, Masalas, Pickles & Condiments",shared item photo
+lemon-pickle-300,,Lemon pickle,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+tomato-pickle-300,,Tomato pickle,"Spices, Masalas, Pickles & Condiments",shared item photo
+appadam-200,,Papad,"Spices, Masalas, Pickles & Condiments",shared item photo
+vadiyalu-200,,Vadiyalu,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+idli-mix-500,,Idli mix,"Spices, Masalas, Pickles & Condiments",shared item photo
+dosa-mix-500,,Dosa mix,"Spices, Masalas, Pickles & Condiments",shared item photo
+jamun-mix-200,,Gulab jamun mix,"Spices, Masalas, Pickles & Condiments",shared item photo
+noodles-4,,Instant noodles,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+pasta-500,,Pasta,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+ketchup-500,,Tomato ketchup,"Spices, Masalas, Pickles & Condiments",shared item photo
+tandra-250,,Mango tandra,"Spices, Masalas, Pickles & Condiments","general photo of this item, not your stock"
+cashew-250,,Palasa cashew,"Ready-to-Cook, Snacks & Confectionery",shared item photo
+badam-250,,Almonds,"Ready-to-Cook, Snacks & Confectionery",shared item photo
+kismis-100,,Raisins,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+dates-500,,Dates,"Ready-to-Cook, Snacks & Confectionery",shared item photo
+pista-100,,Pistachios,"Ready-to-Cook, Snacks & Confectionery",shared item photo
+walnut-100,,Walnuts,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+anjeer-100,,Dried figs,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+milk-500,,Milk,"Dairy, Bakery & Breakfast","general photo of this item, not your stock"
+curd-500,,Curd,"Dairy, Bakery & Breakfast",shared item photo
+buttermilk-200,,Buttermilk,"Dairy, Bakery & Breakfast",shared item photo
+paneer-200,,Paneer,"Dairy, Bakery & Breakfast","general photo of this item, not your stock"
+butter-100,,Butter,"Dairy, Bakery & Breakfast","general photo of this item, not your stock"
+eggs-6,,Eggs,"Dairy, Bakery & Breakfast","general photo of this item, not your stock"
+eggs-30,,Egg tray,"Dairy, Bakery & Breakfast","general photo of this item, not your stock"
+milk-powder-200,,Milk powder,"Dairy, Bakery & Breakfast","general photo of this item, not your stock"
+tea-250,,Tea powder,"Tea, Coffee, Beverages & Health Drinks","general photo of this item, not your stock"
+coffee-100,,Coffee powder,"Tea, Coffee, Beverages & Health Drinks","general photo of this item, not your stock"
+araku-coffee-100,,Araku coffee,"Tea, Coffee, Beverages & Health Drinks","general photo of this item, not your stock"
+green-tea-25,,Green tea bags,"Tea, Coffee, Beverages & Health Drinks",shared item photo
+health-500,,Health drink powder,"Tea, Coffee, Beverages & Health Drinks",shared item photo
+glucose-500,,Glucose powder,"Tea, Coffee, Beverages & Health Drinks",shared item photo
+soft-drink-750,,Soft drink,"Tea, Coffee, Beverages & Health Drinks",shared item photo
+mango-drink-1,,Mango drink,"Tea, Coffee, Beverages & Health Drinks",shared item photo
+water-1,,Drinking water,"Tea, Coffee, Beverages & Health Drinks","general photo of this item, not your stock"
+soda-water-750,,Soda,"Tea, Coffee, Beverages & Health Drinks",shared item photo
+sharbat-700,,Sharbat syrup,"Tea, Coffee, Beverages & Health Drinks",shared item photo
+biscuit-1,,Biscuits,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+rusk-300,,Rusk,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+bread-400,,Bread,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+mixture-250,,Mixture,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+murukulu-250,,Murukulu,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+chips-100,,Potato chips,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+chekkalu-250,,Chekkalu,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+chikki-200,,Groundnut chikki,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+halwa-250,,Madugula halwa,"Ready-to-Cook, Snacks & Confectionery",shared item photo
+gavvalu-250,,Bellam gavvalu,"Ready-to-Cook, Snacks & Confectionery",shared item photo
+sunnundalu-250,,Sunnundalu,"Ready-to-Cook, Snacks & Confectionery","general photo of this item, not your stock"
+chocolate-100,,Chocolates,"Ready-to-Cook, Snacks & Confectionery",shared item photo
+agarbatti-1,,Incense sticks,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+karpuram-50,,Camphor,"Home Cleaning, Puja, OTC & Utility",shared item photo
+vattulu-1,,Cotton wicks,"Home Cleaning, Puja, OTC & Utility",shared item photo
+deepam-oil-500,,Lamp oil,"Home Cleaning, Puja, OTC & Utility",shared item photo
+kumkuma-100,,Kumkuma,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+sambrani-100,,Sambrani,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+dhoop-1,,Dhoop sticks,"Home Cleaning, Puja, OTC & Utility",shared item photo
+matches-10,,Matchboxes,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+candles-6,,Candles,"Home Cleaning, Puja, OTC & Utility",shared item photo
+coconut-1,,Pooja coconut,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+vibhuti-100,,Vibhuti,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+gandham-50,,Sandal powder,"Home Cleaning, Puja, OTC & Utility",shared item photo
+washing-1,,Washing powder,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+detergent-bar-4,,Washing soap,"Home Cleaning, Puja, OTC & Utility",shared item photo
+liquid-detergent-1,,Liquid detergent,"Home Cleaning, Puja, OTC & Utility",shared item photo
+dishbar-3,,Dishwash bar,"Home Cleaning, Puja, OTC & Utility",shared item photo
+dishliquid-500,,Dishwash liquid,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+scrubber-3,,Scrubbers,"Home Cleaning, Puja, OTC & Utility",shared item photo
+phenyl-1,,Phenyl,"Home Cleaning, Puja, OTC & Utility",shared item photo
+floor-1,,Floor cleaner,"Home Cleaning, Puja, OTC & Utility",shared item photo
+toilet-500,,Toilet cleaner,"Home Cleaning, Puja, OTC & Utility",shared item photo
+broom-1,,Grass broom,"Home Cleaning, Puja, OTC & Utility",shared item photo
+stick-broom-1,,Coconut stick broom,"Home Cleaning, Puja, OTC & Utility",shared item photo
+mop-1,,Floor mop,"Home Cleaning, Puja, OTC & Utility",shared item photo
+bags-30,,Garbage bags,"Home Cleaning, Puja, OTC & Utility",shared item photo
+coil-10,,Mosquito coil,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+repellent-1,,Mosquito liquid refill,"Home Cleaning, Puja, OTC & Utility",shared item photo
+mothballs-100,,Mothballs,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+tissue-1,,Tissue napkins,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+foil-1,,Aluminium foil,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+plates-25,,Paper plates,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+cups-50,,Paper cups,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+batteries-2,,Batteries AA,"Home Cleaning, Puja, OTC & Utility","general photo of this item, not your stock"
+soap-4,,Bath soap,"Personal Care, Oral & Baby Essentials","general photo of this item, not your stock"
+toothpaste-150,,Toothpaste,"Personal Care, Oral & Baby Essentials",shared item photo
+toothbrush-1,,Toothbrush,"Personal Care, Oral & Baby Essentials","general photo of this item, not your stock"
+toothpowder-100,,Tooth powder,"Personal Care, Oral & Baby Essentials",shared item photo
+shampoo-180,,Shampoo,"Personal Care, Oral & Baby Essentials",shared item photo
+shampoo-sachet-16,,Shampoo sachets,"Personal Care, Oral & Baby Essentials",shared item photo
+hair-oil-200,,Hair oil,"Personal Care, Oral & Baby Essentials",shared item photo
+shikakai-100,,Shikakai powder,"Personal Care, Oral & Baby Essentials",shared item photo
+kunkudu-250,,Soapnuts,"Personal Care, Oral & Baby Essentials",shared item photo
+talc-100,,Talcum powder,"Personal Care, Oral & Baby Essentials",shared item photo
+cream-50,,Face cream,"Personal Care, Oral & Baby Essentials",shared item photo
+jelly-50,,Petroleum jelly,"Personal Care, Oral & Baby Essentials",shared item photo
+handwash-250,,Hand wash,"Personal Care, Oral & Baby Essentials","general photo of this item, not your stock"
+sanitary-8,,Sanitary pads,"Personal Care, Oral & Baby Essentials",shared item photo
+diapers-10,,Baby diapers,"Personal Care, Oral & Baby Essentials",shared item photo
+baby-soap-1,,Baby soap,"Personal Care, Oral & Baby Essentials",shared item photo
+razor-1,,Razor,"Personal Care, Oral & Baby Essentials","general photo of this item, not your stock"
+comb-1,,Comb,"Personal Care, Oral & Baby Essentials","general photo of this item, not your stock"
+antiseptic-100,,Antiseptic liquid,"Personal Care, Oral & Baby Essentials",shared item photo
