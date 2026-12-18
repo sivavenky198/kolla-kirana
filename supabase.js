@@ -41,7 +41,7 @@ function createDb(url, key) {
         read('orders?select=details&order=created_at,id'),
         read('search_logs?select=query,results_count,created_at&order=id.desc', 20000), // shortcut: insights cover the newest 20,000 searches
       ]);
-      const searches = {};
+      const searches = Object.create(null); // keys are what customers typed
       for (const l of logs) (searches[l.query] ||= { n: 0, found: l.results_count, last: new Date(l.created_at).toISOString() }).n++; // newest first
       return {
         empty: !products.length,

@@ -193,7 +193,8 @@ function createApp({ dataDir, user, pass, db = null, saved = {} }) {
   // A corrupt file throws here on purpose: starting empty would overwrite real orders.
   const load = (name, empty) => fs.existsSync(path.join(dataDir, name)) ? JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')) : empty;
   const orders = db ? saved.orders : load('orders.json', []);
-  const searches = db ? saved.searches : load('searches.json', {});
+  // No prototype: the keys are whatever customers type, "__proto__" included.
+  const searches = Object.assign(Object.create(null), db ? saved.searches : load('searches.json', {}));
   const store = createStore(dataDir, write, db ? saved.overrides : undefined);
   const save = () => write(path.join(dataDir, 'orders.json'), orders);
 

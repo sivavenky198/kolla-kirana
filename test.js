@@ -119,12 +119,13 @@ test('one product list: order, stock, pipeline, tracking, prices, CSV, search lo
   assert.equal((await send('/api/admin/products/' + made.id, { image: 'https://www.google.com/search?q=soap' })).status, 400);
 
   // Search log: counts words, flags what the shop does not have, never stores phone numbers.
-  for (const q of ['toor', 'TOOR ', 'dragon fruit', 'call 98765 43210']) assert.equal((await send('/api/search', { q })).status, 200);
+  for (const q of ['toor', 'TOOR ', 'dragon fruit', 'call 98765 43210', '__proto__', 'constructor']) assert.equal((await send('/api/search', { q })).status, 200);
+  assert.equal(({}).n ?? Object.n, undefined, 'a search term cannot write into built-in objects');
   const { terms } = await (await get('/api/admin/searches')).json();
   assert.equal(terms.find(x => x.term === 'toor').n, 2);
   assert.ok(terms.find(x => x.term === 'toor').found > 0);
   assert.equal(terms.find(x => x.term === 'dragon fruit').found, 0);
-  assert.equal(terms.length, 2);
+  assert.equal(terms.length, 4, 'the two odd words are ordinary searches');
 
   // Pages and files
   for (const url of ['/', '/shop', '/track', '/admin', '/credits', '/app.js', '/app.css']) assert.equal((await get(url)).status, 200, url);
